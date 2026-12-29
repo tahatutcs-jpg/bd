@@ -41,11 +41,11 @@ export default {
   timelineTitle: "Somewhere in this universe, I'm glad I met you.",
   // Replace the second item of each pair with your real memory.
   timeline: [
-    ["The beginning", "Write how it all started."],
-    ["The random conversations", "Add a topic you two somehow talked about for hours."],
-    ["The unforgettable laughs", "Add the joke that still gets you both."],
-    ["The little moments", "Add a small thing you remember."],
-    ["Today", "Another birthday, and still stuck with each other."],
+    ["The beginning", "Randomly enwii i dunno how!."],
+    ["The random chaos", "Start Crying for no reasons at all."],
+    ["The unforgettable laughs", "Well now i do laugh at 7 ate 9."],
+    ["The Fact", "Look i didn't forget it."],
+    ["Today", "Another birthday, and still stuck here XD hahaha."],
   ],
   wish: "May this year bring you happiness you don't have to question, opportunities you don't have to chase endlessly and moments that make you genuinely smile.",
   finalLetter: "Dear Hudeba,\n\nI know I make jokes and probably don't say these things often enough, but I'm genuinely grateful to have you in my life.\n\nThank you for being part of my random days, my conversations, my laughter and all those little moments that become special without us even noticing.\n\nI hope life is gentle with you. I hope you achieve everything you've been quietly wishing for. I hope you always find reasons to smile.\n\nAnd please, never stop being your wonderfully chaotic self.\n\nHere's to more nonsense, more laughter, more memories and many more birthdays.\n\nHappy Birthday, Chanwal.\n\nYou are one of my favourite parts of this little journey called life.\n\nWith lots of love,\nYour favourite person ♡",
