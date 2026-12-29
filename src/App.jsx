@@ -233,7 +233,7 @@ export default function App() {
   useEffect(() => {
     Object.entries(c.colors).forEach(([k, v]) => document.documentElement.style.setProperty("--" + k, v));
   }, []);
-  useEffect(() => window.scrollTo(0, 0), [step]);
+useEffect(() => { window.scrollTo(0, 0); }, [step]);
   const next = () => setStep((s) => s + 1);
   const pages = [<Opening next={next} />, <Reveal music={music} toggle={toggle} />, <Museum />, <Appreciate />, <Letters />, <Universe />, <Cake />, <Gift />, <End replay={() => setStep(0)} />];
   return (
